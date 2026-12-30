@@ -1,5 +1,11 @@
 # TextPrep 0.1.0
 
+**Copyright © 2026 Jacob Dougherty. All rights reserved.**
+
+This code is public for researchers and testers. For licensing and permissions,
+contact [drop0ne@outlook.com](mailto:drop0ne@outlook.com). I’m open to fair,
+good-faith proposals. [Read the full notice](LICENSE).
+
 A small, deterministic preprocessing filter for UTF-8 text records. It trims
 and collapses Unicode whitespace. Lowercasing ASCII and preserving the initial
 byte order mark are optional. Each language runs offline using its standard
